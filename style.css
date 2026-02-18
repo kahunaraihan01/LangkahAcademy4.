@@ -34,6 +34,7 @@ nav {
     margin: 0px;
     padding: 30px;
     list-style: none;
+    color: #213C51;
 }
 .menu ul li {
     margin-left: 20px;
@@ -315,5 +316,6 @@ footer p {
     text-align: center;
     margin-top: 0px;
 }
+
 
 
