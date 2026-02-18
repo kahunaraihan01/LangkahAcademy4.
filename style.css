@@ -15,6 +15,7 @@ nav {
     margin: 10px 0px;
     border-bottom: 5px solid #ddd;
     font-weight: bold;
+    color: #213C51;
 }
 
 
@@ -314,4 +315,5 @@ footer p {
     text-align: center;
     margin-top: 0px;
 }
+
 
